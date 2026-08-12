@@ -195,7 +195,7 @@ Some of those are games. ~20 fps on i7 640x480, could probably be smooth by usin
 
 <img src="./screenshots/lander.png" width="600">
 
-## Credits
+## Credits
 
 Helpful sources :
 
